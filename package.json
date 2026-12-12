@@ -10,7 +10,7 @@
   },
   "keywords": [],
   "dependencies": {
-    "bcrypt": "^5.0.0",
+    "bcrypt": "^6.0.0",
     "connect-session-sequelize": "^7.0.4",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
